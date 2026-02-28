@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fractal Universe | OCA001 X App</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --card: #fff9f0;
+      --ink: #1f1a17;
+      --muted: #685f57;
+      --line: #d6cabb;
+      --accent: #af3b1c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #efe2cf 0, transparent 32rem),
+        linear-gradient(180deg, #fbf6ee 0, var(--bg) 100%);
+      min-height: 100vh;
+    }
+
+    main {
+      max-width: 54rem;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 5rem;
+    }
+
+    .card {
+      background: rgba(255, 249, 240, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      box-shadow: 0 1.5rem 4rem rgba(51, 37, 25, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 1;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 1rem;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    nav {
+      margin-top: 1.75rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fffdf9;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <span class="eyebrow">Fractal Universe</span>
+      <h1>OCA001 X Publishing App</h1>
+      <p>
+        This site exists to support the X app configuration for OCA001 campaign publishing.
+        It provides the public website, callback, privacy, and terms pages required by X.
+      </p>
+      <ul>
+        <li>Purpose: authorized publishing to the Fractal Universe X account</li>
+        <li>App scope: internal operations and campaign automation</li>
+        <li>Operator access: restricted to approved business use</li>
+      </ul>
+      <nav>
+        <a href="./terms/">Terms of Service</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./x/callback/">Callback Page</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
